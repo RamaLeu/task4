@@ -1,6 +1,7 @@
 const FairGen = require("./utils/fairGen");
 const Stats = require("./utils/stats");
 const readLine = require("readline");
+const fs = require('fs');
 var AsciiTable = require("ascii-table");
 let args = process.argv.slice(2);
 if (args.length < 2) {
@@ -9,6 +10,10 @@ if (args.length < 2) {
 }
 if (args[0] < 2) {
   console.log("There must be atleast 2 boxes to play the game!");
+  process.exit(1);
+}
+if(!fs.existsSync(args[1])){
+  console.log('Wrong or nonexistant morty file!');
   process.exit(1);
 }
 
