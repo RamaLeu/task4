@@ -15,7 +15,7 @@ class Morty {
     while(boxes.filter(b=>!b.removed).length >2){
       const remaining = boxes.filter(b => !b.removed && !b.mortys_box && !b.ricks_box);
       if (remaining.length === 0) break;
-      tempIndex = 0;
+      let tempIndex = 0;
         const boxToRemove = remaining[tempIndex];
       boxToRemove.removed = true;
     }

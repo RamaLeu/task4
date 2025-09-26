@@ -1,6 +1,6 @@
 class Morty {
   constructor() {
-    this.name = "Basic Morty";
+    this.name = "Classic Morty";
     // this.speech = {
     //   start_hash: `Oh geez, Rick, hiding portal in one of the {N} boxes sounds like a bad idea.`,
     //   end_hash: "Aw, jeez, Rick, I found the portal!",
